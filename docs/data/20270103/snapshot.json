@@ -1,0 +1,3396 @@
+{
+  "date": "20270103",
+  "generated_at": "2027-01-03 04:27:42",
+  "requested_timeframe": "last-3-d",
+  "resolved_timeframe": "2026-12-31 2027-01-03",
+  "region": "Global",
+  "source_directory": "data_20270103",
+  "snapshots": [
+    {
+      "keyword": "Translator",
+      "timestamp": "2027-01-03 04:05:45",
+      "filename": "related_queries_Translator_20270103_040545.json",
+      "top": [
+        {
+          "query": "english translator",
+          "value": 100
+        },
+        {
+          "query": "english",
+          "value": 100
+        },
+        {
+          "query": "translator to english",
+          "value": 84
+        },
+        {
+          "query": "google translator",
+          "value": 58
+        },
+        {
+          "query": "translator tagalog",
+          "value": 22
+        },
+        {
+          "query": "language",
+          "value": 20
+        },
+        {
+          "query": "language translator",
+          "value": 20
+        },
+        {
+          "query": "spanish translator",
+          "value": 20
+        },
+        {
+          "query": "spanish",
+          "value": 20
+        },
+        {
+          "query": "tagalog english translator",
+          "value": 19
+        },
+        {
+          "query": "english to tagalog translator",
+          "value": 16
+        },
+        {
+          "query": "english to tagalog",
+          "value": 16
+        },
+        {
+          "query": "code translator",
+          "value": 15
+        },
+        {
+          "query": "hindi translator",
+          "value": 13
+        },
+        {
+          "query": "morse translator",
+          "value": 12
+        },
+        {
+          "query": "morse code",
+          "value": 12
+        },
+        {
+          "query": "morse code translator",
+          "value": 11
+        },
+        {
+          "query": "english spanish translator",
+          "value": 11
+        },
+        {
+          "query": "translator hindi to english",
+          "value": 10
+        },
+        {
+          "query": "hindi english translator",
+          "value": 10
+        },
+        {
+          "query": "translator english to spanish",
+          "value": 9
+        },
+        {
+          "query": "ai translator",
+          "value": 9
+        },
+        {
+          "query": "translator spanish to english",
+          "value": 9
+        },
+        {
+          "query": "chinese translator",
+          "value": 8
+        },
+        {
+          "query": "translator app",
+          "value": 8
+        }
+      ],
+      "rising": [
+        {
+          "query": "translator polsko włoski",
+          "value": 100
+        },
+        {
+          "query": "google translator english to bengali",
+          "value": 70
+        },
+        {
+          "query": "microsoft bing translator",
+          "value": 40
+        }
+      ]
+    },
+    {
+      "keyword": "Generator",
+      "timestamp": "2027-01-03 04:05:45",
+      "filename": "related_queries_Generator_20270103_040545.json",
+      "top": [
+        {
+          "query": "ai generator",
+          "value": 100
+        },
+        {
+          "query": "video generator",
+          "value": 49
+        },
+        {
+          "query": "ai video generator",
+          "value": 41
+        },
+        {
+          "query": "random generator",
+          "value": 38
+        },
+        {
+          "query": "font generator",
+          "value": 33
+        },
+        {
+          "query": "font",
+          "value": 32
+        },
+        {
+          "query": "image generator",
+          "value": 30
+        },
+        {
+          "query": "number generator",
+          "value": 28
+        },
+        {
+          "query": "name generator",
+          "value": 26
+        },
+        {
+          "query": "ai generator image",
+          "value": 23
+        },
+        {
+          "query": "ai video generator free",
+          "value": 21
+        },
+        {
+          "query": "random number generator",
+          "value": 19
+        },
+        {
+          "query": "text generator",
+          "value": 17
+        },
+        {
+          "query": "qr generator",
+          "value": 15
+        },
+        {
+          "query": "qr code generator",
+          "value": 13
+        },
+        {
+          "query": "qr code",
+          "value": 13
+        },
+        {
+          "query": "barcode generator",
+          "value": 10
+        },
+        {
+          "query": "voice generator",
+          "value": 9
+        },
+        {
+          "query": "home generator",
+          "value": 8
+        },
+        {
+          "query": "image generator ai free",
+          "value": 8
+        },
+        {
+          "query": "word generator",
+          "value": 7
+        },
+        {
+          "query": "password generator",
+          "value": 6
+        },
+        {
+          "query": "solar generator",
+          "value": 6
+        },
+        {
+          "query": "inverter generator",
+          "value": 6
+        },
+        {
+          "query": "ai voice generator",
+          "value": 6
+        }
+      ],
+      "rising": [
+        {
+          "query": "champion inverter generator alternatives",
+          "value": 2600
+        },
+        {
+          "query": "word of the year 2027 generator",
+          "value": 550
+        },
+        {
+          "query": "stadt land fluss buchstaben generator",
+          "value": 250
+        },
+        {
+          "query": "newspaper generator",
+          "value": 250
+        },
+        {
+          "query": "tambola number generator",
+          "value": 250
+        },
+        {
+          "query": "bingo number generator",
+          "value": 130
+        },
+        {
+          "query": "pictionary word generator",
+          "value": 120
+        },
+        {
+          "query": "charades generator",
+          "value": 110
+        },
+        {
+          "query": "pictionary generator",
+          "value": 110
+        },
+        {
+          "query": "bingo generator",
+          "value": 90
+        },
+        {
+          "query": "bingo card generator",
+          "value": 80
+        },
+        {
+          "query": "catan map generator",
+          "value": 70
+        },
+        {
+          "query": "random team generator",
+          "value": 50
+        },
+        {
+          "query": "catan board generator",
+          "value": 40
+        }
+      ]
+    },
+    {
+      "keyword": "Example",
+      "timestamp": "2027-01-03 04:05:45",
+      "filename": "related_queries_Example_20270103_040545.json",
+      "top": [
+        {
+          "query": "for example",
+          "value": 100
+        },
+        {
+          "query": "which",
+          "value": 23
+        },
+        {
+          "query": "example resume",
+          "value": 7
+        },
+        {
+          "query": "sentence example",
+          "value": 6
+        },
+        {
+          "query": "email example",
+          "value": 4
+        },
+        {
+          "query": "check example",
+          "value": 3
+        },
+        {
+          "query": "cover letter example",
+          "value": 3
+        },
+        {
+          "query": "cv example",
+          "value": 3
+        },
+        {
+          "query": "address example",
+          "value": 3
+        },
+        {
+          "query": "example of resume",
+          "value": 2
+        },
+        {
+          "query": "example synonym",
+          "value": 2
+        },
+        {
+          "query": "for example nothing",
+          "value": 1
+        },
+        {
+          "query": "vision board example",
+          "value": 0
+        },
+        {
+          "query": "example of stocks",
+          "value": 0
+        },
+        {
+          "query": "list female for example we hear",
+          "value": 0
+        },
+        {
+          "query": "ethnic origin example",
+          "value": 0
+        },
+        {
+          "query": "example of vision board",
+          "value": 0
+        },
+        {
+          "query": "example.com",
+          "value": 0
+        },
+        {
+          "query": "what is meant by a water divide give an example",
+          "value": 0
+        },
+        {
+          "query": "india phone number example",
+          "value": 0
+        },
+        {
+          "query": "make an example mtg",
+          "value": 0
+        },
+        {
+          "query": "housekeeper resume example",
+          "value": 0
+        }
+      ],
+      "rising": [
+        {
+          "query": "list female for example we hear",
+          "value": 3650
+        },
+        {
+          "query": "make an example mtg",
+          "value": 200
+        },
+        {
+          "query": "ethnic origin example",
+          "value": 140
+        },
+        {
+          "query": "example of vision board",
+          "value": 130
+        },
+        {
+          "query": "vision board example",
+          "value": 100
+        },
+        {
+          "query": "what is meant by a water divide give an example",
+          "value": 90
+        },
+        {
+          "query": "example.com",
+          "value": 80
+        },
+        {
+          "query": "example of stocks",
+          "value": 70
+        },
+        {
+          "query": "india phone number example",
+          "value": 50
+        },
+        {
+          "query": "housekeeper resume example",
+          "value": 50
+        }
+      ]
+    },
+    {
+      "keyword": "Convert",
+      "timestamp": "2027-01-03 04:05:45",
+      "filename": "related_queries_Convert_20270103_040545.json",
+      "top": [
+        {
+          "query": "convert pdf",
+          "value": 100
+        },
+        {
+          "query": "convert to pdf",
+          "value": 90
+        },
+        {
+          "query": "mp3 convert",
+          "value": 61
+        },
+        {
+          "query": "the convert",
+          "value": 56
+        },
+        {
+          "query": "free convert",
+          "value": 54
+        },
+        {
+          "query": "youtube convert",
+          "value": 50
+        },
+        {
+          "query": "online convert",
+          "value": 47
+        },
+        {
+          "query": "convert to mp3",
+          "value": 46
+        },
+        {
+          "query": "convert to word",
+          "value": 41
+        },
+        {
+          "query": "youtube convert mp3",
+          "value": 38
+        },
+        {
+          "query": "youtube mp3",
+          "value": 37
+        },
+        {
+          "query": "convert pdf to word",
+          "value": 37
+        },
+        {
+          "query": "word to pdf",
+          "value": 36
+        },
+        {
+          "query": "pdf to word",
+          "value": 36
+        },
+        {
+          "query": "convert video",
+          "value": 33
+        },
+        {
+          "query": "convert jpg",
+          "value": 32
+        },
+        {
+          "query": "youtube convert to mp3",
+          "value": 30
+        },
+        {
+          "query": "youtube to mp3",
+          "value": 30
+        },
+        {
+          "query": "convert to jpg",
+          "value": 29
+        },
+        {
+          "query": "convert mp4",
+          "value": 25
+        },
+        {
+          "query": "youtube convert mp3 player",
+          "value": 21
+        },
+        {
+          "query": "convert to mp4",
+          "value": 21
+        },
+        {
+          "query": "convert youtube to mp3 player",
+          "value": 20
+        },
+        {
+          "query": "youtube to mp3 player",
+          "value": 19
+        },
+        {
+          "query": "convert to pdf free",
+          "value": 18
+        }
+      ],
+      "rising": [
+        {
+          "query": "convert $1,681,636,133",
+          "value": 1300
+        },
+        {
+          "query": "the most reluctant convert",
+          "value": 60
+        },
+        {
+          "query": "convert 5 miles to km",
+          "value": 50
+        },
+        {
+          "query": "convert video to gif",
+          "value": 40
+        },
+        {
+          "query": "youtube video to mp3 convert app",
+          "value": 40
+        },
+        {
+          "query": "aaha convert",
+          "value": 40
+        }
+      ]
+    },
+    {
+      "keyword": "Online",
+      "timestamp": "2027-01-03 04:05:45",
+      "filename": "related_queries_Online_20270103_040545.json",
+      "top": [
+        {
+          "query": "casino online",
+          "value": 100
+        },
+        {
+          "query": "online game",
+          "value": 16
+        },
+        {
+          "query": "online games",
+          "value": 16
+        },
+        {
+          "query": "online casinos",
+          "value": 14
+        },
+        {
+          "query": "sabarimala online",
+          "value": 7
+        },
+        {
+          "query": "online casino 🇦🇹 edelspiel.blog",
+          "value": 7
+        },
+        {
+          "query": "kamal yojana apply online",
+          "value": 6
+        },
+        {
+          "query": "tv online",
+          "value": 6
+        },
+        {
+          "query": "cm kamal yojana apply online",
+          "value": 6
+        },
+        {
+          "query": "online sbi",
+          "value": 5
+        },
+        {
+          "query": "sabarimala online booking",
+          "value": 5
+        },
+        {
+          "query": "mega da virada online",
+          "value": 5
+        },
+        {
+          "query": "nv casino",
+          "value": 5
+        },
+        {
+          "query": "radio online",
+          "value": 4
+        },
+        {
+          "query": "loterias online",
+          "value": 4
+        },
+        {
+          "query": "casino online giocomax.blog",
+          "value": 4
+        },
+        {
+          "query": "free games online",
+          "value": 4
+        },
+        {
+          "query": "gta 6 online",
+          "value": 4
+        },
+        {
+          "query": "casino online 🇩🇪 www.spielreich.blog",
+          "value": 4
+        },
+        {
+          "query": "kasyno online polaro.blog",
+          "value": 4
+        },
+        {
+          "query": "kamal yojana online registration",
+          "value": 3
+        },
+        {
+          "query": "casino online 🇩🇪 spielreich.blog",
+          "value": 2
+        },
+        {
+          "query": "online casino 🇩🇪 bonuswaage.blog",
+          "value": 2
+        },
+        {
+          "query": "online casino 🇩🇪 bonusigel.blog",
+          "value": 2
+        },
+        {
+          "query": "casino online migliori giocomax.blog",
+          "value": 1
+        }
+      ],
+      "rising": [
+        {
+          "query": "online casino 🇦🇹 edelspiel.blog",
+          "value": 88900
+        },
+        {
+          "query": "casino online giocomax.blog",
+          "value": 48500
+        },
+        {
+          "query": "casino online 🇩🇪 www.spielreich.blog",
+          "value": 44200
+        },
+        {
+          "query": "kasyno online polaro.blog",
+          "value": 43950
+        },
+        {
+          "query": "casino online 🇩🇪 spielreich.blog",
+          "value": 25150
+        },
+        {
+          "query": "online casino 🇩🇪 bonusigel.blog",
+          "value": 19300
+        },
+        {
+          "query": "online casino 🇩🇪 bonuswaage.blog",
+          "value": 18700
+        },
+        {
+          "query": "casino online migliori giocomax.blog",
+          "value": 16900
+        },
+        {
+          "query": "casino online österreich www.edelspiel.blog",
+          "value": 16500
+        },
+        {
+          "query": "casino online austria www.edelspiel.blog",
+          "value": 15300
+        },
+        {
+          "query": "mega da virada online",
+          "value": 600
+        },
+        {
+          "query": "loterias online",
+          "value": 550
+        }
+      ]
+    },
+    {
+      "keyword": "Downloader",
+      "timestamp": "2027-01-03 04:05:45",
+      "filename": "related_queries_Downloader_20270103_040545.json",
+      "top": [
+        {
+          "query": "video downloader",
+          "value": 100
+        },
+        {
+          "query": "video",
+          "value": 98
+        },
+        {
+          "query": "youtube downloader",
+          "value": 38
+        },
+        {
+          "query": "instagram downloader",
+          "value": 34
+        },
+        {
+          "query": "downloader tiktok",
+          "value": 27
+        },
+        {
+          "query": "facebook downloader",
+          "value": 19
+        },
+        {
+          "query": "download",
+          "value": 18
+        },
+        {
+          "query": "youtube downloader video",
+          "value": 16
+        },
+        {
+          "query": "mp3",
+          "value": 13
+        },
+        {
+          "query": "instagram video downloader",
+          "value": 13
+        },
+        {
+          "query": "mp3 downloader",
+          "value": 13
+        },
+        {
+          "query": "pinterest downloader",
+          "value": 13
+        },
+        {
+          "query": "downloader video tiktok",
+          "value": 13
+        },
+        {
+          "query": "facebook downloader video",
+          "value": 12
+        },
+        {
+          "query": "pinterest video downloader",
+          "value": 10
+        },
+        {
+          "query": "download video",
+          "value": 9
+        },
+        {
+          "query": "twitter downloader",
+          "value": 9
+        },
+        {
+          "query": "music downloader",
+          "value": 8
+        },
+        {
+          "query": "downloader app",
+          "value": 7
+        },
+        {
+          "query": "video downloader without watermark",
+          "value": 7
+        },
+        {
+          "query": "online video downloader",
+          "value": 6
+        },
+        {
+          "query": "yt downloader",
+          "value": 6
+        },
+        {
+          "query": "reel downloader",
+          "value": 6
+        },
+        {
+          "query": "video downloader free",
+          "value": 6
+        },
+        {
+          "query": "youtube mp3 downloader",
+          "value": 5
+        }
+      ],
+      "rising": [
+        {
+          "query": "open source media downloader maglev",
+          "value": 6550
+        },
+        {
+          "query": "insta downloader free",
+          "value": 160
+        },
+        {
+          "query": "parrot downloader",
+          "value": 120
+        },
+        {
+          "query": "instagram downloader video free without watermark",
+          "value": 80
+        },
+        {
+          "query": "reel downloader free",
+          "value": 60
+        },
+        {
+          "query": "youtube downloader audio wav mp3",
+          "value": 40
+        }
+      ]
+    },
+    {
+      "keyword": "Maker",
+      "timestamp": "2027-01-03 04:05:45",
+      "filename": "related_queries_Maker_20270103_040545.json",
+      "top": [
+        {
+          "query": "coffee maker",
+          "value": 100
+        },
+        {
+          "query": "the maker",
+          "value": 85
+        },
+        {
+          "query": "ice maker",
+          "value": 85
+        },
+        {
+          "query": "video maker",
+          "value": 39
+        },
+        {
+          "query": "ninja",
+          "value": 28
+        },
+        {
+          "query": "ice cream maker",
+          "value": 24
+        },
+        {
+          "query": "bread maker",
+          "value": 23
+        },
+        {
+          "query": "world maker",
+          "value": 21
+        },
+        {
+          "query": "waffle maker",
+          "value": 19
+        },
+        {
+          "query": "game maker",
+          "value": 18
+        },
+        {
+          "query": "ninja coffee maker",
+          "value": 13
+        },
+        {
+          "query": "cuisinart",
+          "value": 12
+        },
+        {
+          "query": "cricut",
+          "value": 12
+        },
+        {
+          "query": "gif",
+          "value": 12
+        },
+        {
+          "query": "gif maker",
+          "value": 12
+        },
+        {
+          "query": "cricut maker",
+          "value": 12
+        },
+        {
+          "query": "keurig coffee maker",
+          "value": 11
+        },
+        {
+          "query": "collage maker",
+          "value": 11
+        },
+        {
+          "query": "espresso maker",
+          "value": 11
+        },
+        {
+          "query": "soup maker",
+          "value": 11
+        },
+        {
+          "query": "ai video maker",
+          "value": 11
+        },
+        {
+          "query": "instagram video download without water maker",
+          "value": 10
+        },
+        {
+          "query": "label maker",
+          "value": 10
+        },
+        {
+          "query": "pdf maker",
+          "value": 9
+        },
+        {
+          "query": "tier maker",
+          "value": 9
+        }
+      ],
+      "rising": [
+        {
+          "query": "cola ride ice maker flask",
+          "value": 2200
+        },
+        {
+          "query": "bingo card maker",
+          "value": 250
+        },
+        {
+          "query": "the scandal maker has returned 46",
+          "value": 200
+        },
+        {
+          "query": "bingo maker",
+          "value": 160
+        },
+        {
+          "query": "instagram collage maker",
+          "value": 160
+        },
+        {
+          "query": "alpha damien's trouble maker",
+          "value": 150
+        },
+        {
+          "query": "tarpapel maker",
+          "value": 140
+        },
+        {
+          "query": "makur maker",
+          "value": 110
+        },
+        {
+          "query": "chai maker",
+          "value": 100
+        },
+        {
+          "query": "rpg maker u2u",
+          "value": 90
+        },
+        {
+          "query": "vision board maker",
+          "value": 80
+        },
+        {
+          "query": "free collage maker",
+          "value": 70
+        },
+        {
+          "query": "photo collage maker",
+          "value": 70
+        },
+        {
+          "query": "collage maker",
+          "value": 60
+        },
+        {
+          "query": "online collage maker",
+          "value": 60
+        },
+        {
+          "query": "instagram video download without water maker hd",
+          "value": 50
+        },
+        {
+          "query": "rain maker",
+          "value": 50
+        }
+      ]
+    },
+    {
+      "keyword": "Creator",
+      "timestamp": "2027-01-03 04:05:45",
+      "filename": "related_queries_Creator_20270103_040545.json",
+      "top": [
+        {
+          "query": "the creator",
+          "value": 100
+        },
+        {
+          "query": "content creator",
+          "value": 41
+        },
+        {
+          "query": "tyler the creator",
+          "value": 22
+        },
+        {
+          "query": "ai creator",
+          "value": 22
+        },
+        {
+          "query": "creator roblox",
+          "value": 20
+        },
+        {
+          "query": "veni creator",
+          "value": 18
+        },
+        {
+          "query": "video creator",
+          "value": 17
+        },
+        {
+          "query": "lego creator",
+          "value": 16
+        },
+        {
+          "query": "youtube creator",
+          "value": 15
+        },
+        {
+          "query": "tiktok creator",
+          "value": 12
+        },
+        {
+          "query": "creator 5 pro",
+          "value": 9
+        },
+        {
+          "query": "ugc",
+          "value": 9
+        },
+        {
+          "query": "game creator",
+          "value": 9
+        },
+        {
+          "query": "ugc creator",
+          "value": 9
+        },
+        {
+          "query": "creator studio",
+          "value": 9
+        },
+        {
+          "query": "flashforge",
+          "value": 8
+        },
+        {
+          "query": "veni creator spiritus",
+          "value": 8
+        },
+        {
+          "query": "image creator",
+          "value": 8
+        },
+        {
+          "query": "character creator",
+          "value": 8
+        },
+        {
+          "query": "creator hub",
+          "value": 8
+        },
+        {
+          "query": "flashforge creator 5",
+          "value": 7
+        },
+        {
+          "query": "app creator",
+          "value": 7
+        },
+        {
+          "query": "digital creator",
+          "value": 7
+        },
+        {
+          "query": "facebook creator",
+          "value": 6
+        },
+        {
+          "query": "avatar creator",
+          "value": 6
+        }
+      ],
+      "rising": [
+        {
+          "query": "lego creator harry potter et la chambre des secrets",
+          "value": 46950
+        },
+        {
+          "query": "living creator tumbler",
+          "value": 10550
+        },
+        {
+          "query": "content creator byu football wager",
+          "value": 7500
+        },
+        {
+          "query": "1988 john carpenter movie",
+          "value": 3150
+        },
+        {
+          "query": "south park co creator",
+          "value": 2350
+        },
+        {
+          "query": "veni creator prayer",
+          "value": 1700
+        },
+        {
+          "query": "himno veni creator",
+          "value": 1200
+        },
+        {
+          "query": "oração veni creator",
+          "value": 1000
+        },
+        {
+          "query": "veni creator latim",
+          "value": 950
+        },
+        {
+          "query": "veni creator en español",
+          "value": 950
+        },
+        {
+          "query": "veni creator",
+          "value": 950
+        },
+        {
+          "query": "veni creator spiritus prayer",
+          "value": 900
+        },
+        {
+          "query": "veni creator spiritus",
+          "value": 900
+        },
+        {
+          "query": "veni creator spiritus lyrics",
+          "value": 850
+        },
+        {
+          "query": "te deum prayer",
+          "value": 850
+        },
+        {
+          "query": "veni creator spiritus latim",
+          "value": 750
+        },
+        {
+          "query": "veni creator letra",
+          "value": 700
+        },
+        {
+          "query": "veni creator spiritus letra",
+          "value": 550
+        },
+        {
+          "query": "vení creator",
+          "value": 550
+        },
+        {
+          "query": "veni creator spiritus testo latino e italiano",
+          "value": 450
+        },
+        {
+          "query": "te deum",
+          "value": 450
+        },
+        {
+          "query": "veni creator spiritus português",
+          "value": 400
+        },
+        {
+          "query": "veni creator spiritus testo",
+          "value": 400
+        },
+        {
+          "query": "wallace and gromit creator",
+          "value": 350
+        },
+        {
+          "query": "creator of genesis",
+          "value": 300
+        }
+      ]
+    },
+    {
+      "keyword": "Editor",
+      "timestamp": "2027-01-03 04:05:45",
+      "filename": "related_queries_Editor_20270103_040545.json",
+      "top": [
+        {
+          "query": "editor video",
+          "value": 100
+        },
+        {
+          "query": "editor pdf",
+          "value": 85
+        },
+        {
+          "query": "pdf",
+          "value": 85
+        },
+        {
+          "query": "ai editor",
+          "value": 83
+        },
+        {
+          "query": "photo editor",
+          "value": 75
+        },
+        {
+          "query": "online editor",
+          "value": 63
+        },
+        {
+          "query": "ai photo",
+          "value": 38
+        },
+        {
+          "query": "photo ai editor",
+          "value": 37
+        },
+        {
+          "query": "image editor",
+          "value": 28
+        },
+        {
+          "query": "pdf online editor",
+          "value": 22
+        },
+        {
+          "query": "vs editor",
+          "value": 21
+        },
+        {
+          "query": "free ai editor",
+          "value": 20
+        },
+        {
+          "query": "save editor",
+          "value": 19
+        },
+        {
+          "query": "video editor ai",
+          "value": 17
+        },
+        {
+          "query": "free video editor",
+          "value": 17
+        },
+        {
+          "query": "pdf editor free",
+          "value": 17
+        },
+        {
+          "query": "free pdf editor",
+          "value": 17
+        },
+        {
+          "query": "photo editor free",
+          "value": 15
+        },
+        {
+          "query": "ai image editor",
+          "value": 14
+        },
+        {
+          "query": "text editor",
+          "value": 14
+        },
+        {
+          "query": "roy editor",
+          "value": 13
+        },
+        {
+          "query": "capcut editor",
+          "value": 13
+        },
+        {
+          "query": "capcut",
+          "value": 13
+        },
+        {
+          "query": "vn editor",
+          "value": 11
+        },
+        {
+          "query": "online video editor",
+          "value": 10
+        }
+      ],
+      "rising": [
+        {
+          "query": "editing max",
+          "value": 1950
+        },
+        {
+          "query": "roy editor video",
+          "value": 200
+        },
+        {
+          "query": "royal editor video",
+          "value": 200
+        },
+        {
+          "query": "winc editor",
+          "value": 110
+        },
+        {
+          "query": "vi editor in",
+          "value": 60
+        },
+        {
+          "query": "ai editor rsp editing",
+          "value": 60
+        },
+        {
+          "query": "roy editor",
+          "value": 60
+        },
+        {
+          "query": "royal editor",
+          "value": 60
+        },
+        {
+          "query": "mera prompt",
+          "value": 50
+        },
+        {
+          "query": "youcam online editor",
+          "value": 50
+        },
+        {
+          "query": "gemini photo editor",
+          "value": 40
+        },
+        {
+          "query": "ai photo editor anup sagar",
+          "value": 40
+        },
+        {
+          "query": "vi editor",
+          "value": 40
+        },
+        {
+          "query": "html editor online",
+          "value": 40
+        },
+        {
+          "query": "hemingway editor",
+          "value": 40
+        }
+      ]
+    },
+    {
+      "keyword": "Processor",
+      "timestamp": "2027-01-03 04:05:45",
+      "filename": "related_queries_Processor_20270103_040545.json",
+      "top": [
+        {
+          "query": "food processor",
+          "value": 100
+        },
+        {
+          "query": "best processor",
+          "value": 32
+        },
+        {
+          "query": "intel",
+          "value": 31
+        },
+        {
+          "query": "intel processor",
+          "value": 30
+        },
+        {
+          "query": "amd processor",
+          "value": 23
+        },
+        {
+          "query": "amd",
+          "value": 23
+        },
+        {
+          "query": "ryzen processor",
+          "value": 23
+        },
+        {
+          "query": "laptop",
+          "value": 21
+        },
+        {
+          "query": "ninja processor",
+          "value": 14
+        },
+        {
+          "query": "ninja",
+          "value": 14
+        },
+        {
+          "query": "snapdragon processor",
+          "value": 14
+        },
+        {
+          "query": "i5 processor",
+          "value": 14
+        },
+        {
+          "query": "snapdragon",
+          "value": 13
+        },
+        {
+          "query": "blender",
+          "value": 13
+        },
+        {
+          "query": "ninja food processor",
+          "value": 12
+        },
+        {
+          "query": "blender food processor",
+          "value": 11
+        },
+        {
+          "query": "food blender",
+          "value": 11
+        },
+        {
+          "query": "ryzen 5",
+          "value": 10
+        },
+        {
+          "query": "i7 processor",
+          "value": 9
+        },
+        {
+          "query": "cpu",
+          "value": 8
+        },
+        {
+          "query": "cuisinart",
+          "value": 8
+        },
+        {
+          "query": "amd ryzen 5",
+          "value": 8
+        },
+        {
+          "query": "cuisinart food processor",
+          "value": 8
+        },
+        {
+          "query": "ssd",
+          "value": 8
+        },
+        {
+          "query": "asus",
+          "value": 7
+        }
+      ],
+      "rising": [
+        {
+          "query": "vivo t4 pro 5g 6500 mah battery 7 gen 4 processor",
+          "value": 2800
+        },
+        {
+          "query": "amd ryzen 7 9850x3d 8-core processor",
+          "value": 200
+        },
+        {
+          "query": "pcpartpicker",
+          "value": 70
+        },
+        {
+          "query": "asus v16 16 2k gaming laptop intel core 5 processor 210h with nvidia geforce rtx 3050",
+          "value": 60
+        },
+        {
+          "query": "best phone under 35000 with best processor",
+          "value": 60
+        },
+        {
+          "query": "one plus nord 6",
+          "value": 60
+        }
+      ]
+    }
+  ],
+  "grouped_snapshots": [
+    {
+      "name": "Translation And Creation",
+      "slug": "translation-and-creation",
+      "snapshots": [
+        {
+          "keyword": "Translator",
+          "timestamp": "2027-01-03 04:05:45",
+          "filename": "related_queries_Translator_20270103_040545.json",
+          "top": [
+            {
+              "query": "english translator",
+              "value": 100
+            },
+            {
+              "query": "english",
+              "value": 100
+            },
+            {
+              "query": "translator to english",
+              "value": 84
+            },
+            {
+              "query": "google translator",
+              "value": 58
+            },
+            {
+              "query": "translator tagalog",
+              "value": 22
+            },
+            {
+              "query": "language",
+              "value": 20
+            },
+            {
+              "query": "language translator",
+              "value": 20
+            },
+            {
+              "query": "spanish translator",
+              "value": 20
+            },
+            {
+              "query": "spanish",
+              "value": 20
+            },
+            {
+              "query": "tagalog english translator",
+              "value": 19
+            },
+            {
+              "query": "english to tagalog translator",
+              "value": 16
+            },
+            {
+              "query": "english to tagalog",
+              "value": 16
+            },
+            {
+              "query": "code translator",
+              "value": 15
+            },
+            {
+              "query": "hindi translator",
+              "value": 13
+            },
+            {
+              "query": "morse translator",
+              "value": 12
+            },
+            {
+              "query": "morse code",
+              "value": 12
+            },
+            {
+              "query": "morse code translator",
+              "value": 11
+            },
+            {
+              "query": "english spanish translator",
+              "value": 11
+            },
+            {
+              "query": "translator hindi to english",
+              "value": 10
+            },
+            {
+              "query": "hindi english translator",
+              "value": 10
+            },
+            {
+              "query": "translator english to spanish",
+              "value": 9
+            },
+            {
+              "query": "ai translator",
+              "value": 9
+            },
+            {
+              "query": "translator spanish to english",
+              "value": 9
+            },
+            {
+              "query": "chinese translator",
+              "value": 8
+            },
+            {
+              "query": "translator app",
+              "value": 8
+            }
+          ],
+          "rising": [
+            {
+              "query": "translator polsko włoski",
+              "value": 100
+            },
+            {
+              "query": "google translator english to bengali",
+              "value": 70
+            },
+            {
+              "query": "microsoft bing translator",
+              "value": 40
+            }
+          ]
+        },
+        {
+          "keyword": "Generator",
+          "timestamp": "2027-01-03 04:05:45",
+          "filename": "related_queries_Generator_20270103_040545.json",
+          "top": [
+            {
+              "query": "ai generator",
+              "value": 100
+            },
+            {
+              "query": "video generator",
+              "value": 49
+            },
+            {
+              "query": "ai video generator",
+              "value": 41
+            },
+            {
+              "query": "random generator",
+              "value": 38
+            },
+            {
+              "query": "font generator",
+              "value": 33
+            },
+            {
+              "query": "font",
+              "value": 32
+            },
+            {
+              "query": "image generator",
+              "value": 30
+            },
+            {
+              "query": "number generator",
+              "value": 28
+            },
+            {
+              "query": "name generator",
+              "value": 26
+            },
+            {
+              "query": "ai generator image",
+              "value": 23
+            },
+            {
+              "query": "ai video generator free",
+              "value": 21
+            },
+            {
+              "query": "random number generator",
+              "value": 19
+            },
+            {
+              "query": "text generator",
+              "value": 17
+            },
+            {
+              "query": "qr generator",
+              "value": 15
+            },
+            {
+              "query": "qr code generator",
+              "value": 13
+            },
+            {
+              "query": "qr code",
+              "value": 13
+            },
+            {
+              "query": "barcode generator",
+              "value": 10
+            },
+            {
+              "query": "voice generator",
+              "value": 9
+            },
+            {
+              "query": "home generator",
+              "value": 8
+            },
+            {
+              "query": "image generator ai free",
+              "value": 8
+            },
+            {
+              "query": "word generator",
+              "value": 7
+            },
+            {
+              "query": "password generator",
+              "value": 6
+            },
+            {
+              "query": "solar generator",
+              "value": 6
+            },
+            {
+              "query": "inverter generator",
+              "value": 6
+            },
+            {
+              "query": "ai voice generator",
+              "value": 6
+            }
+          ],
+          "rising": [
+            {
+              "query": "champion inverter generator alternatives",
+              "value": 2600
+            },
+            {
+              "query": "word of the year 2027 generator",
+              "value": 550
+            },
+            {
+              "query": "stadt land fluss buchstaben generator",
+              "value": 250
+            },
+            {
+              "query": "newspaper generator",
+              "value": 250
+            },
+            {
+              "query": "tambola number generator",
+              "value": 250
+            },
+            {
+              "query": "bingo number generator",
+              "value": 130
+            },
+            {
+              "query": "pictionary word generator",
+              "value": 120
+            },
+            {
+              "query": "charades generator",
+              "value": 110
+            },
+            {
+              "query": "pictionary generator",
+              "value": 110
+            },
+            {
+              "query": "bingo generator",
+              "value": 90
+            },
+            {
+              "query": "bingo card generator",
+              "value": 80
+            },
+            {
+              "query": "catan map generator",
+              "value": 70
+            },
+            {
+              "query": "random team generator",
+              "value": 50
+            },
+            {
+              "query": "catan board generator",
+              "value": 40
+            }
+          ]
+        },
+        {
+          "keyword": "Example",
+          "timestamp": "2027-01-03 04:05:45",
+          "filename": "related_queries_Example_20270103_040545.json",
+          "top": [
+            {
+              "query": "for example",
+              "value": 100
+            },
+            {
+              "query": "which",
+              "value": 23
+            },
+            {
+              "query": "example resume",
+              "value": 7
+            },
+            {
+              "query": "sentence example",
+              "value": 6
+            },
+            {
+              "query": "email example",
+              "value": 4
+            },
+            {
+              "query": "check example",
+              "value": 3
+            },
+            {
+              "query": "cover letter example",
+              "value": 3
+            },
+            {
+              "query": "cv example",
+              "value": 3
+            },
+            {
+              "query": "address example",
+              "value": 3
+            },
+            {
+              "query": "example of resume",
+              "value": 2
+            },
+            {
+              "query": "example synonym",
+              "value": 2
+            },
+            {
+              "query": "for example nothing",
+              "value": 1
+            },
+            {
+              "query": "vision board example",
+              "value": 0
+            },
+            {
+              "query": "example of stocks",
+              "value": 0
+            },
+            {
+              "query": "list female for example we hear",
+              "value": 0
+            },
+            {
+              "query": "ethnic origin example",
+              "value": 0
+            },
+            {
+              "query": "example of vision board",
+              "value": 0
+            },
+            {
+              "query": "example.com",
+              "value": 0
+            },
+            {
+              "query": "what is meant by a water divide give an example",
+              "value": 0
+            },
+            {
+              "query": "india phone number example",
+              "value": 0
+            },
+            {
+              "query": "make an example mtg",
+              "value": 0
+            },
+            {
+              "query": "housekeeper resume example",
+              "value": 0
+            }
+          ],
+          "rising": [
+            {
+              "query": "list female for example we hear",
+              "value": 3650
+            },
+            {
+              "query": "make an example mtg",
+              "value": 200
+            },
+            {
+              "query": "ethnic origin example",
+              "value": 140
+            },
+            {
+              "query": "example of vision board",
+              "value": 130
+            },
+            {
+              "query": "vision board example",
+              "value": 100
+            },
+            {
+              "query": "what is meant by a water divide give an example",
+              "value": 90
+            },
+            {
+              "query": "example.com",
+              "value": 80
+            },
+            {
+              "query": "example of stocks",
+              "value": 70
+            },
+            {
+              "query": "india phone number example",
+              "value": 50
+            },
+            {
+              "query": "housekeeper resume example",
+              "value": 50
+            }
+          ]
+        },
+        {
+          "keyword": "Convert",
+          "timestamp": "2027-01-03 04:05:45",
+          "filename": "related_queries_Convert_20270103_040545.json",
+          "top": [
+            {
+              "query": "convert pdf",
+              "value": 100
+            },
+            {
+              "query": "convert to pdf",
+              "value": 90
+            },
+            {
+              "query": "mp3 convert",
+              "value": 61
+            },
+            {
+              "query": "the convert",
+              "value": 56
+            },
+            {
+              "query": "free convert",
+              "value": 54
+            },
+            {
+              "query": "youtube convert",
+              "value": 50
+            },
+            {
+              "query": "online convert",
+              "value": 47
+            },
+            {
+              "query": "convert to mp3",
+              "value": 46
+            },
+            {
+              "query": "convert to word",
+              "value": 41
+            },
+            {
+              "query": "youtube convert mp3",
+              "value": 38
+            },
+            {
+              "query": "youtube mp3",
+              "value": 37
+            },
+            {
+              "query": "convert pdf to word",
+              "value": 37
+            },
+            {
+              "query": "word to pdf",
+              "value": 36
+            },
+            {
+              "query": "pdf to word",
+              "value": 36
+            },
+            {
+              "query": "convert video",
+              "value": 33
+            },
+            {
+              "query": "convert jpg",
+              "value": 32
+            },
+            {
+              "query": "youtube convert to mp3",
+              "value": 30
+            },
+            {
+              "query": "youtube to mp3",
+              "value": 30
+            },
+            {
+              "query": "convert to jpg",
+              "value": 29
+            },
+            {
+              "query": "convert mp4",
+              "value": 25
+            },
+            {
+              "query": "youtube convert mp3 player",
+              "value": 21
+            },
+            {
+              "query": "convert to mp4",
+              "value": 21
+            },
+            {
+              "query": "convert youtube to mp3 player",
+              "value": 20
+            },
+            {
+              "query": "youtube to mp3 player",
+              "value": 19
+            },
+            {
+              "query": "convert to pdf free",
+              "value": 18
+            }
+          ],
+          "rising": [
+            {
+              "query": "convert $1,681,636,133",
+              "value": 1300
+            },
+            {
+              "query": "the most reluctant convert",
+              "value": 60
+            },
+            {
+              "query": "convert 5 miles to km",
+              "value": 50
+            },
+            {
+              "query": "convert video to gif",
+              "value": 40
+            },
+            {
+              "query": "youtube video to mp3 convert app",
+              "value": 40
+            },
+            {
+              "query": "aaha convert",
+              "value": 40
+            }
+          ]
+        },
+        {
+          "keyword": "Online",
+          "timestamp": "2027-01-03 04:05:45",
+          "filename": "related_queries_Online_20270103_040545.json",
+          "top": [
+            {
+              "query": "casino online",
+              "value": 100
+            },
+            {
+              "query": "online game",
+              "value": 16
+            },
+            {
+              "query": "online games",
+              "value": 16
+            },
+            {
+              "query": "online casinos",
+              "value": 14
+            },
+            {
+              "query": "sabarimala online",
+              "value": 7
+            },
+            {
+              "query": "online casino 🇦🇹 edelspiel.blog",
+              "value": 7
+            },
+            {
+              "query": "kamal yojana apply online",
+              "value": 6
+            },
+            {
+              "query": "tv online",
+              "value": 6
+            },
+            {
+              "query": "cm kamal yojana apply online",
+              "value": 6
+            },
+            {
+              "query": "online sbi",
+              "value": 5
+            },
+            {
+              "query": "sabarimala online booking",
+              "value": 5
+            },
+            {
+              "query": "mega da virada online",
+              "value": 5
+            },
+            {
+              "query": "nv casino",
+              "value": 5
+            },
+            {
+              "query": "radio online",
+              "value": 4
+            },
+            {
+              "query": "loterias online",
+              "value": 4
+            },
+            {
+              "query": "casino online giocomax.blog",
+              "value": 4
+            },
+            {
+              "query": "free games online",
+              "value": 4
+            },
+            {
+              "query": "gta 6 online",
+              "value": 4
+            },
+            {
+              "query": "casino online 🇩🇪 www.spielreich.blog",
+              "value": 4
+            },
+            {
+              "query": "kasyno online polaro.blog",
+              "value": 4
+            },
+            {
+              "query": "kamal yojana online registration",
+              "value": 3
+            },
+            {
+              "query": "casino online 🇩🇪 spielreich.blog",
+              "value": 2
+            },
+            {
+              "query": "online casino 🇩🇪 bonuswaage.blog",
+              "value": 2
+            },
+            {
+              "query": "online casino 🇩🇪 bonusigel.blog",
+              "value": 2
+            },
+            {
+              "query": "casino online migliori giocomax.blog",
+              "value": 1
+            }
+          ],
+          "rising": [
+            {
+              "query": "online casino 🇦🇹 edelspiel.blog",
+              "value": 88900
+            },
+            {
+              "query": "casino online giocomax.blog",
+              "value": 48500
+            },
+            {
+              "query": "casino online 🇩🇪 www.spielreich.blog",
+              "value": 44200
+            },
+            {
+              "query": "kasyno online polaro.blog",
+              "value": 43950
+            },
+            {
+              "query": "casino online 🇩🇪 spielreich.blog",
+              "value": 25150
+            },
+            {
+              "query": "online casino 🇩🇪 bonusigel.blog",
+              "value": 19300
+            },
+            {
+              "query": "online casino 🇩🇪 bonuswaage.blog",
+              "value": 18700
+            },
+            {
+              "query": "casino online migliori giocomax.blog",
+              "value": 16900
+            },
+            {
+              "query": "casino online österreich www.edelspiel.blog",
+              "value": 16500
+            },
+            {
+              "query": "casino online austria www.edelspiel.blog",
+              "value": 15300
+            },
+            {
+              "query": "mega da virada online",
+              "value": 600
+            },
+            {
+              "query": "loterias online",
+              "value": 550
+            }
+          ]
+        },
+        {
+          "keyword": "Downloader",
+          "timestamp": "2027-01-03 04:05:45",
+          "filename": "related_queries_Downloader_20270103_040545.json",
+          "top": [
+            {
+              "query": "video downloader",
+              "value": 100
+            },
+            {
+              "query": "video",
+              "value": 98
+            },
+            {
+              "query": "youtube downloader",
+              "value": 38
+            },
+            {
+              "query": "instagram downloader",
+              "value": 34
+            },
+            {
+              "query": "downloader tiktok",
+              "value": 27
+            },
+            {
+              "query": "facebook downloader",
+              "value": 19
+            },
+            {
+              "query": "download",
+              "value": 18
+            },
+            {
+              "query": "youtube downloader video",
+              "value": 16
+            },
+            {
+              "query": "mp3",
+              "value": 13
+            },
+            {
+              "query": "instagram video downloader",
+              "value": 13
+            },
+            {
+              "query": "mp3 downloader",
+              "value": 13
+            },
+            {
+              "query": "pinterest downloader",
+              "value": 13
+            },
+            {
+              "query": "downloader video tiktok",
+              "value": 13
+            },
+            {
+              "query": "facebook downloader video",
+              "value": 12
+            },
+            {
+              "query": "pinterest video downloader",
+              "value": 10
+            },
+            {
+              "query": "download video",
+              "value": 9
+            },
+            {
+              "query": "twitter downloader",
+              "value": 9
+            },
+            {
+              "query": "music downloader",
+              "value": 8
+            },
+            {
+              "query": "downloader app",
+              "value": 7
+            },
+            {
+              "query": "video downloader without watermark",
+              "value": 7
+            },
+            {
+              "query": "online video downloader",
+              "value": 6
+            },
+            {
+              "query": "yt downloader",
+              "value": 6
+            },
+            {
+              "query": "reel downloader",
+              "value": 6
+            },
+            {
+              "query": "video downloader free",
+              "value": 6
+            },
+            {
+              "query": "youtube mp3 downloader",
+              "value": 5
+            }
+          ],
+          "rising": [
+            {
+              "query": "open source media downloader maglev",
+              "value": 6550
+            },
+            {
+              "query": "insta downloader free",
+              "value": 160
+            },
+            {
+              "query": "parrot downloader",
+              "value": 120
+            },
+            {
+              "query": "instagram downloader video free without watermark",
+              "value": 80
+            },
+            {
+              "query": "reel downloader free",
+              "value": 60
+            },
+            {
+              "query": "youtube downloader audio wav mp3",
+              "value": 40
+            }
+          ]
+        },
+        {
+          "keyword": "Maker",
+          "timestamp": "2027-01-03 04:05:45",
+          "filename": "related_queries_Maker_20270103_040545.json",
+          "top": [
+            {
+              "query": "coffee maker",
+              "value": 100
+            },
+            {
+              "query": "the maker",
+              "value": 85
+            },
+            {
+              "query": "ice maker",
+              "value": 85
+            },
+            {
+              "query": "video maker",
+              "value": 39
+            },
+            {
+              "query": "ninja",
+              "value": 28
+            },
+            {
+              "query": "ice cream maker",
+              "value": 24
+            },
+            {
+              "query": "bread maker",
+              "value": 23
+            },
+            {
+              "query": "world maker",
+              "value": 21
+            },
+            {
+              "query": "waffle maker",
+              "value": 19
+            },
+            {
+              "query": "game maker",
+              "value": 18
+            },
+            {
+              "query": "ninja coffee maker",
+              "value": 13
+            },
+            {
+              "query": "cuisinart",
+              "value": 12
+            },
+            {
+              "query": "cricut",
+              "value": 12
+            },
+            {
+              "query": "gif",
+              "value": 12
+            },
+            {
+              "query": "gif maker",
+              "value": 12
+            },
+            {
+              "query": "cricut maker",
+              "value": 12
+            },
+            {
+              "query": "keurig coffee maker",
+              "value": 11
+            },
+            {
+              "query": "collage maker",
+              "value": 11
+            },
+            {
+              "query": "espresso maker",
+              "value": 11
+            },
+            {
+              "query": "soup maker",
+              "value": 11
+            },
+            {
+              "query": "ai video maker",
+              "value": 11
+            },
+            {
+              "query": "instagram video download without water maker",
+              "value": 10
+            },
+            {
+              "query": "label maker",
+              "value": 10
+            },
+            {
+              "query": "pdf maker",
+              "value": 9
+            },
+            {
+              "query": "tier maker",
+              "value": 9
+            }
+          ],
+          "rising": [
+            {
+              "query": "cola ride ice maker flask",
+              "value": 2200
+            },
+            {
+              "query": "bingo card maker",
+              "value": 250
+            },
+            {
+              "query": "the scandal maker has returned 46",
+              "value": 200
+            },
+            {
+              "query": "bingo maker",
+              "value": 160
+            },
+            {
+              "query": "instagram collage maker",
+              "value": 160
+            },
+            {
+              "query": "alpha damien's trouble maker",
+              "value": 150
+            },
+            {
+              "query": "tarpapel maker",
+              "value": 140
+            },
+            {
+              "query": "makur maker",
+              "value": 110
+            },
+            {
+              "query": "chai maker",
+              "value": 100
+            },
+            {
+              "query": "rpg maker u2u",
+              "value": 90
+            },
+            {
+              "query": "vision board maker",
+              "value": 80
+            },
+            {
+              "query": "free collage maker",
+              "value": 70
+            },
+            {
+              "query": "photo collage maker",
+              "value": 70
+            },
+            {
+              "query": "collage maker",
+              "value": 60
+            },
+            {
+              "query": "online collage maker",
+              "value": 60
+            },
+            {
+              "query": "instagram video download without water maker hd",
+              "value": 50
+            },
+            {
+              "query": "rain maker",
+              "value": 50
+            }
+          ]
+        },
+        {
+          "keyword": "Creator",
+          "timestamp": "2027-01-03 04:05:45",
+          "filename": "related_queries_Creator_20270103_040545.json",
+          "top": [
+            {
+              "query": "the creator",
+              "value": 100
+            },
+            {
+              "query": "content creator",
+              "value": 41
+            },
+            {
+              "query": "tyler the creator",
+              "value": 22
+            },
+            {
+              "query": "ai creator",
+              "value": 22
+            },
+            {
+              "query": "creator roblox",
+              "value": 20
+            },
+            {
+              "query": "veni creator",
+              "value": 18
+            },
+            {
+              "query": "video creator",
+              "value": 17
+            },
+            {
+              "query": "lego creator",
+              "value": 16
+            },
+            {
+              "query": "youtube creator",
+              "value": 15
+            },
+            {
+              "query": "tiktok creator",
+              "value": 12
+            },
+            {
+              "query": "creator 5 pro",
+              "value": 9
+            },
+            {
+              "query": "ugc",
+              "value": 9
+            },
+            {
+              "query": "game creator",
+              "value": 9
+            },
+            {
+              "query": "ugc creator",
+              "value": 9
+            },
+            {
+              "query": "creator studio",
+              "value": 9
+            },
+            {
+              "query": "flashforge",
+              "value": 8
+            },
+            {
+              "query": "veni creator spiritus",
+              "value": 8
+            },
+            {
+              "query": "image creator",
+              "value": 8
+            },
+            {
+              "query": "character creator",
+              "value": 8
+            },
+            {
+              "query": "creator hub",
+              "value": 8
+            },
+            {
+              "query": "flashforge creator 5",
+              "value": 7
+            },
+            {
+              "query": "app creator",
+              "value": 7
+            },
+            {
+              "query": "digital creator",
+              "value": 7
+            },
+            {
+              "query": "facebook creator",
+              "value": 6
+            },
+            {
+              "query": "avatar creator",
+              "value": 6
+            }
+          ],
+          "rising": [
+            {
+              "query": "lego creator harry potter et la chambre des secrets",
+              "value": 46950
+            },
+            {
+              "query": "living creator tumbler",
+              "value": 10550
+            },
+            {
+              "query": "content creator byu football wager",
+              "value": 7500
+            },
+            {
+              "query": "1988 john carpenter movie",
+              "value": 3150
+            },
+            {
+              "query": "south park co creator",
+              "value": 2350
+            },
+            {
+              "query": "veni creator prayer",
+              "value": 1700
+            },
+            {
+              "query": "himno veni creator",
+              "value": 1200
+            },
+            {
+              "query": "oração veni creator",
+              "value": 1000
+            },
+            {
+              "query": "veni creator latim",
+              "value": 950
+            },
+            {
+              "query": "veni creator en español",
+              "value": 950
+            },
+            {
+              "query": "veni creator",
+              "value": 950
+            },
+            {
+              "query": "veni creator spiritus prayer",
+              "value": 900
+            },
+            {
+              "query": "veni creator spiritus",
+              "value": 900
+            },
+            {
+              "query": "veni creator spiritus lyrics",
+              "value": 850
+            },
+            {
+              "query": "te deum prayer",
+              "value": 850
+            },
+            {
+              "query": "veni creator spiritus latim",
+              "value": 750
+            },
+            {
+              "query": "veni creator letra",
+              "value": 700
+            },
+            {
+              "query": "veni creator spiritus letra",
+              "value": 550
+            },
+            {
+              "query": "vení creator",
+              "value": 550
+            },
+            {
+              "query": "veni creator spiritus testo latino e italiano",
+              "value": 450
+            },
+            {
+              "query": "te deum",
+              "value": 450
+            },
+            {
+              "query": "veni creator spiritus português",
+              "value": 400
+            },
+            {
+              "query": "veni creator spiritus testo",
+              "value": 400
+            },
+            {
+              "query": "wallace and gromit creator",
+              "value": 350
+            },
+            {
+              "query": "creator of genesis",
+              "value": 300
+            }
+          ]
+        },
+        {
+          "keyword": "Editor",
+          "timestamp": "2027-01-03 04:05:45",
+          "filename": "related_queries_Editor_20270103_040545.json",
+          "top": [
+            {
+              "query": "editor video",
+              "value": 100
+            },
+            {
+              "query": "editor pdf",
+              "value": 85
+            },
+            {
+              "query": "pdf",
+              "value": 85
+            },
+            {
+              "query": "ai editor",
+              "value": 83
+            },
+            {
+              "query": "photo editor",
+              "value": 75
+            },
+            {
+              "query": "online editor",
+              "value": 63
+            },
+            {
+              "query": "ai photo",
+              "value": 38
+            },
+            {
+              "query": "photo ai editor",
+              "value": 37
+            },
+            {
+              "query": "image editor",
+              "value": 28
+            },
+            {
+              "query": "pdf online editor",
+              "value": 22
+            },
+            {
+              "query": "vs editor",
+              "value": 21
+            },
+            {
+              "query": "free ai editor",
+              "value": 20
+            },
+            {
+              "query": "save editor",
+              "value": 19
+            },
+            {
+              "query": "video editor ai",
+              "value": 17
+            },
+            {
+              "query": "free video editor",
+              "value": 17
+            },
+            {
+              "query": "pdf editor free",
+              "value": 17
+            },
+            {
+              "query": "free pdf editor",
+              "value": 17
+            },
+            {
+              "query": "photo editor free",
+              "value": 15
+            },
+            {
+              "query": "ai image editor",
+              "value": 14
+            },
+            {
+              "query": "text editor",
+              "value": 14
+            },
+            {
+              "query": "roy editor",
+              "value": 13
+            },
+            {
+              "query": "capcut editor",
+              "value": 13
+            },
+            {
+              "query": "capcut",
+              "value": 13
+            },
+            {
+              "query": "vn editor",
+              "value": 11
+            },
+            {
+              "query": "online video editor",
+              "value": 10
+            }
+          ],
+          "rising": [
+            {
+              "query": "editing max",
+              "value": 1950
+            },
+            {
+              "query": "roy editor video",
+              "value": 200
+            },
+            {
+              "query": "royal editor video",
+              "value": 200
+            },
+            {
+              "query": "winc editor",
+              "value": 110
+            },
+            {
+              "query": "vi editor in",
+              "value": 60
+            },
+            {
+              "query": "ai editor rsp editing",
+              "value": 60
+            },
+            {
+              "query": "roy editor",
+              "value": 60
+            },
+            {
+              "query": "royal editor",
+              "value": 60
+            },
+            {
+              "query": "mera prompt",
+              "value": 50
+            },
+            {
+              "query": "youcam online editor",
+              "value": 50
+            },
+            {
+              "query": "gemini photo editor",
+              "value": 40
+            },
+            {
+              "query": "ai photo editor anup sagar",
+              "value": 40
+            },
+            {
+              "query": "vi editor",
+              "value": 40
+            },
+            {
+              "query": "html editor online",
+              "value": 40
+            },
+            {
+              "query": "hemingway editor",
+              "value": 40
+            }
+          ]
+        },
+        {
+          "keyword": "Processor",
+          "timestamp": "2027-01-03 04:05:45",
+          "filename": "related_queries_Processor_20270103_040545.json",
+          "top": [
+            {
+              "query": "food processor",
+              "value": 100
+            },
+            {
+              "query": "best processor",
+              "value": 32
+            },
+            {
+              "query": "intel",
+              "value": 31
+            },
+            {
+              "query": "intel processor",
+              "value": 30
+            },
+            {
+              "query": "amd processor",
+              "value": 23
+            },
+            {
+              "query": "amd",
+              "value": 23
+            },
+            {
+              "query": "ryzen processor",
+              "value": 23
+            },
+            {
+              "query": "laptop",
+              "value": 21
+            },
+            {
+              "query": "ninja processor",
+              "value": 14
+            },
+            {
+              "query": "ninja",
+              "value": 14
+            },
+            {
+              "query": "snapdragon processor",
+              "value": 14
+            },
+            {
+              "query": "i5 processor",
+              "value": 14
+            },
+            {
+              "query": "snapdragon",
+              "value": 13
+            },
+            {
+              "query": "blender",
+              "value": 13
+            },
+            {
+              "query": "ninja food processor",
+              "value": 12
+            },
+            {
+              "query": "blender food processor",
+              "value": 11
+            },
+            {
+              "query": "food blender",
+              "value": 11
+            },
+            {
+              "query": "ryzen 5",
+              "value": 10
+            },
+            {
+              "query": "i7 processor",
+              "value": 9
+            },
+            {
+              "query": "cpu",
+              "value": 8
+            },
+            {
+              "query": "cuisinart",
+              "value": 8
+            },
+            {
+              "query": "amd ryzen 5",
+              "value": 8
+            },
+            {
+              "query": "cuisinart food processor",
+              "value": 8
+            },
+            {
+              "query": "ssd",
+              "value": 8
+            },
+            {
+              "query": "asus",
+              "value": 7
+            }
+          ],
+          "rising": [
+            {
+              "query": "vivo t4 pro 5g 6500 mah battery 7 gen 4 processor",
+              "value": 2800
+            },
+            {
+              "query": "amd ryzen 7 9850x3d 8-core processor",
+              "value": 200
+            },
+            {
+              "query": "pcpartpicker",
+              "value": 70
+            },
+            {
+              "query": "asus v16 16 2k gaming laptop intel core 5 processor 210h with nvidia geforce rtx 3050",
+              "value": 60
+            },
+            {
+              "query": "best phone under 35000 with best processor",
+              "value": 60
+            },
+            {
+              "query": "one plus nord 6",
+              "value": 60
+            }
+          ]
+        }
+      ],
+      "missing_keywords": [],
+      "configured_keywords": 10,
+      "successful_keywords": 10
+    },
+    {
+      "name": "Design And Delivery",
+      "slug": "design-and-delivery",
+      "snapshots": [],
+      "missing_keywords": [
+        "Designer",
+        "Compiler",
+        "Analyzer",
+        "Evaluator",
+        "Sender",
+        "Receiver",
+        "Interpreter",
+        "Uploader",
+        "Calculator",
+        "Sample"
+      ],
+      "configured_keywords": 10,
+      "successful_keywords": 0
+    },
+    {
+      "name": "Templates And Discovery",
+      "slug": "templates-and-discovery",
+      "snapshots": [],
+      "missing_keywords": [
+        "Template",
+        "Format",
+        "Builder",
+        "Scheme",
+        "Pattern",
+        "Checker",
+        "Detector",
+        "Scraper",
+        "Manager",
+        "Explorer"
+      ],
+      "configured_keywords": 10,
+      "successful_keywords": 0
+    },
+    {
+      "name": "Planning And Tracking",
+      "slug": "planning-and-tracking",
+      "snapshots": [],
+      "missing_keywords": [
+        "Dashboard",
+        "Planner",
+        "Tracker",
+        "Recorder",
+        "Optimizer"
+      ],
+      "configured_keywords": 5,
+      "successful_keywords": 0
+    },
+    {
+      "name": "Automation And Monitoring",
+      "slug": "automation-and-monitoring",
+      "snapshots": [],
+      "missing_keywords": [
+        "Scheduler",
+        "Converter",
+        "Viewer",
+        "Extractor",
+        "Monitor",
+        "Notifier",
+        "Verifier",
+        "Simulator",
+        "Assistant",
+        "Constructor"
+      ],
+      "configured_keywords": 10,
+      "successful_keywords": 0
+    },
+    {
+      "name": "Navigation And Response",
+      "slug": "navigation-and-response",
+      "snapshots": [],
+      "missing_keywords": [
+        "Comparator",
+        "Navigator",
+        "Syncer",
+        "Connector",
+        "Cataloger",
+        "Responder"
+      ],
+      "configured_keywords": 6,
+      "successful_keywords": 0
+    }
+  ],
+  "high_rising_trends": [
+    {
+      "keyword": "Generator",
+      "query": "champion inverter generator alternatives",
+      "value": 2600
+    },
+    {
+      "keyword": "Generator",
+      "query": "word of the year 2027 generator",
+      "value": 550
+    },
+    {
+      "keyword": "Example",
+      "query": "list female for example we hear",
+      "value": 3650
+    },
+    {
+      "keyword": "Convert",
+      "query": "convert $1,681,636,133",
+      "value": 1300
+    },
+    {
+      "keyword": "Online",
+      "query": "online casino 🇦🇹 edelspiel.blog",
+      "value": 88900
+    },
+    {
+      "keyword": "Online",
+      "query": "casino online giocomax.blog",
+      "value": 48500
+    },
+    {
+      "keyword": "Online",
+      "query": "casino online 🇩🇪 www.spielreich.blog",
+      "value": 44200
+    },
+    {
+      "keyword": "Online",
+      "query": "kasyno online polaro.blog",
+      "value": 43950
+    },
+    {
+      "keyword": "Online",
+      "query": "casino online 🇩🇪 spielreich.blog",
+      "value": 25150
+    },
+    {
+      "keyword": "Online",
+      "query": "online casino 🇩🇪 bonusigel.blog",
+      "value": 19300
+    },
+    {
+      "keyword": "Online",
+      "query": "online casino 🇩🇪 bonuswaage.blog",
+      "value": 18700
+    },
+    {
+      "keyword": "Online",
+      "query": "casino online migliori giocomax.blog",
+      "value": 16900
+    },
+    {
+      "keyword": "Online",
+      "query": "casino online österreich www.edelspiel.blog",
+      "value": 16500
+    },
+    {
+      "keyword": "Online",
+      "query": "casino online austria www.edelspiel.blog",
+      "value": 15300
+    },
+    {
+      "keyword": "Online",
+      "query": "mega da virada online",
+      "value": 600
+    },
+    {
+      "keyword": "Online",
+      "query": "loterias online",
+      "value": 550
+    },
+    {
+      "keyword": "Downloader",
+      "query": "open source media downloader maglev",
+      "value": 6550
+    },
+    {
+      "keyword": "Maker",
+      "query": "cola ride ice maker flask",
+      "value": 2200
+    },
+    {
+      "keyword": "Creator",
+      "query": "lego creator harry potter et la chambre des secrets",
+      "value": 46950
+    },
+    {
+      "keyword": "Creator",
+      "query": "living creator tumbler",
+      "value": 10550
+    },
+    {
+      "keyword": "Creator",
+      "query": "content creator byu football wager",
+      "value": 7500
+    },
+    {
+      "keyword": "Creator",
+      "query": "1988 john carpenter movie",
+      "value": 3150
+    },
+    {
+      "keyword": "Creator",
+      "query": "south park co creator",
+      "value": 2350
+    },
+    {
+      "keyword": "Creator",
+      "query": "veni creator prayer",
+      "value": 1700
+    },
+    {
+      "keyword": "Creator",
+      "query": "himno veni creator",
+      "value": 1200
+    },
+    {
+      "keyword": "Creator",
+      "query": "oração veni creator",
+      "value": 1000
+    },
+    {
+      "keyword": "Creator",
+      "query": "veni creator latim",
+      "value": 950
+    },
+    {
+      "keyword": "Creator",
+      "query": "veni creator en español",
+      "value": 950
+    },
+    {
+      "keyword": "Creator",
+      "query": "veni creator",
+      "value": 950
+    },
+    {
+      "keyword": "Creator",
+      "query": "veni creator spiritus prayer",
+      "value": 900
+    },
+    {
+      "keyword": "Creator",
+      "query": "veni creator spiritus",
+      "value": 900
+    },
+    {
+      "keyword": "Creator",
+      "query": "veni creator spiritus lyrics",
+      "value": 850
+    },
+    {
+      "keyword": "Creator",
+      "query": "te deum prayer",
+      "value": 850
+    },
+    {
+      "keyword": "Creator",
+      "query": "veni creator spiritus latim",
+      "value": 750
+    },
+    {
+      "keyword": "Creator",
+      "query": "veni creator letra",
+      "value": 700
+    },
+    {
+      "keyword": "Creator",
+      "query": "veni creator spiritus letra",
+      "value": 550
+    },
+    {
+      "keyword": "Creator",
+      "query": "vení creator",
+      "value": 550
+    },
+    {
+      "keyword": "Editor",
+      "query": "editing max",
+      "value": 1950
+    },
+    {
+      "keyword": "Processor",
+      "query": "vivo t4 pro 5g 6500 mah battery 7 gen 4 processor",
+      "value": 2800
+    }
+  ],
+  "summary": {
+    "configured_keywords": 51,
+    "successful_keywords": 10,
+    "failed_keywords": 41,
+    "high_rising_count": 39
+  },
+  "files": {
+    "csv": "data/20270103/daily_report_20270103.csv",
+    "json": "data/20270103/snapshot.json",
+    "history": "data/history.json",
+    "assets": [
+      "data/20270103/daily_report_20270103.csv",
+      "data/20270103/related_queries_Convert_20270103_040545.json",
+      "data/20270103/related_queries_Creator_20270103_040545.json",
+      "data/20270103/related_queries_Downloader_20270103_040545.json",
+      "data/20270103/related_queries_Editor_20270103_040545.json",
+      "data/20270103/related_queries_Example_20270103_040545.json",
+      "data/20270103/related_queries_Generator_20270103_040545.json",
+      "data/20270103/related_queries_Maker_20270103_040545.json",
+      "data/20270103/related_queries_Online_20270103_040545.json",
+      "data/20270103/related_queries_Processor_20270103_040545.json",
+      "data/20270103/related_queries_Translator_20270103_040545.json"
+    ]
+  }
+}
